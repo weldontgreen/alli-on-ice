@@ -1,0 +1,9 @@
+private*/
+personal*/
+recordings/
+*.mp4
+*.mov
+*.gif
+*.webm
+__pycache__/
+_site/
