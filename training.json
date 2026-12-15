@@ -1,0 +1,339 @@
+{
+  "id": "figure-skating-foundations",
+  "version": 1,
+  "sessions": [
+    {
+      "id": "training-a",
+      "label": "Training A",
+      "title": "Backward skating",
+      "goal": "Build confidence, shift weight and link crossovers.",
+      "activities": [
+        {
+          "id": "training-a-warm-up",
+          "exerciseId": "warm-up",
+          "minutes": 5
+        },
+        {
+          "id": "training-a-backward-swizzles",
+          "exerciseId": "backward-swizzles",
+          "minutes": 5
+        },
+        {
+          "id": "training-a-backward-glides",
+          "exerciseId": "backward-glides",
+          "minutes": 5
+        },
+        {
+          "id": "training-a-circle-pumps",
+          "exerciseId": "circle-pumps",
+          "minutes": 5
+        },
+        {
+          "id": "training-a-backward-crossovers",
+          "exerciseId": "backward-crossovers",
+          "minutes": 7
+        },
+        {
+          "id": "training-a-free",
+          "exerciseId": "free",
+          "minutes": 3
+        }
+      ]
+    },
+    {
+      "id": "training-b",
+      "label": "Training B",
+      "title": "Balance & jumps",
+      "goal": "Build edge control and balance for first jumps.",
+      "activities": [
+        {
+          "id": "training-b-warm-up",
+          "exerciseId": "warm-up",
+          "minutes": 5,
+          "description": "Skate relaxed forward laps and add easy backward skating when comfortable."
+        },
+        {
+          "id": "training-b-forward-glides",
+          "exerciseId": "forward-glides",
+          "minutes": 5
+        },
+        {
+          "id": "training-b-edges",
+          "exerciseId": "edges",
+          "minutes": 5
+        },
+        {
+          "id": "training-b-turns",
+          "exerciseId": "turns",
+          "minutes": 4
+        },
+        {
+          "id": "training-b-hops",
+          "exerciseId": "hops",
+          "minutes": 4
+        },
+        {
+          "id": "training-b-landing",
+          "exerciseId": "landing",
+          "minutes": 5
+        },
+        {
+          "id": "training-b-free",
+          "exerciseId": "free",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "id": "training-c",
+      "label": "Training C",
+      "title": "Putting skills together",
+      "goal": "Connect familiar moves into flowing sequences.",
+      "activities": [
+        {
+          "id": "training-c-warm-up",
+          "exerciseId": "warm-up",
+          "minutes": 5
+        },
+        {
+          "id": "training-c-forward-crossovers",
+          "exerciseId": "forward-crossovers",
+          "minutes": 5
+        },
+        {
+          "id": "training-c-backward-crossovers",
+          "exerciseId": "backward-crossovers",
+          "minutes": 5
+        },
+        {
+          "id": "training-c-directions",
+          "exerciseId": "directions",
+          "minutes": 5
+        },
+        {
+          "id": "training-c-prep",
+          "exerciseId": "prep",
+          "minutes": 7
+        },
+        {
+          "id": "training-c-creative",
+          "exerciseId": "creative",
+          "minutes": 3
+        }
+      ]
+    }
+  ],
+  "exercises": {
+    "warm-up": {
+      "name": "Warm-up",
+      "fi": "Alkulämmittely",
+      "description": "Start with easy forward skating, knee bends and controlled stops.",
+      "target": "Alternate easy laps and stops.",
+      "cues": [
+        "Look ahead",
+        "Bend knees softly"
+      ],
+      "mistake": "Starting too fast",
+      "readiness": "Check the ice is clear and stay near support if needed.",
+      "illustration": null,
+      "media": null
+    },
+    "backward-swizzles": {
+      "name": "Backward swizzles",
+      "fi": "Makkarat taaksepäin",
+      "description": "Make lemon shapes backwards. Start toes close, slide heels apart, then draw them back in.",
+      "target": "3 sets of 8 in a row",
+      "cues": [
+        "Bend as you open",
+        "Press evenly through both feet"
+      ],
+      "mistake": "Letting feet spread too wide",
+      "readiness": "Start with small shapes. Look behind before moving.",
+      "illustration": "lemons",
+      "media": null
+    },
+    "backward-glides": {
+      "name": "Backward one-foot glides",
+      "fi": "Yhden jalan liuku taaksepäin",
+      "description": "Glide backwards on two feet, shift onto one foot and lift the other just off the ice.",
+      "target": "5 per foot • aim for 3 seconds",
+      "cues": [
+        "Keep hips level",
+        "Look along your path"
+      ],
+      "mistake": "Leaning back",
+      "readiness": "Stay on two feet until you can stop and glide backwards safely.",
+      "illustration": "back",
+      "media": null
+    },
+    "circle-pumps": {
+      "name": "Backward circle pumps",
+      "fi": "Potkulaudat taaksepäin ympyrällä",
+      "description": "Glide backwards around a circle. Use the outer foot for repeated half lemons.",
+      "target": "3 rounds of 8 pushes each way",
+      "cues": [
+        "Keep the inner knee soft",
+        "Return feet close together"
+      ],
+      "mistake": "Pushing with toe picks",
+      "readiness": "Practise backward lemons first. Check the circle is clear.",
+      "illustration": "circle",
+      "media": null
+    },
+    "backward-crossovers": {
+      "name": "Backward crossovers",
+      "fi": "Sirklaus taaksepäin / takaperinsirklaus",
+      "description": "Start with circle pumps. Transfer weight smoothly as the outside skate crosses in front of the inside skate.",
+      "target": "Single crossings both ways, then link when steady",
+      "cues": [
+        "Bend both knees",
+        "Look along the circle",
+        "Finish each weight shift"
+      ],
+      "mistake": "Rushing the crossing",
+      "readiness": "Use pumps and backward glides until steady and shown the crossing by a coach.",
+      "illustration": "circle",
+      "media": null
+    },
+    "free": {
+      "name": "Free skating",
+      "fi": "Vapaata luistelua",
+      "description": "Skate easily and repeat a favourite movement.",
+      "target": "Finish at a relaxed pace",
+      "cues": [
+        "Leave space",
+        "Keep knees soft"
+      ],
+      "mistake": "Adding speed when tired",
+      "readiness": "Choose a skill you can already control.",
+      "illustration": null,
+      "media": null
+    },
+    "forward-glides": {
+      "name": "Forward one-foot glides",
+      "fi": "Yhden jalan liuku eteenpäin",
+      "description": "Glide forward and move your weight over one skate. Lift the other slightly.",
+      "target": "5 per foot • aim for 5 seconds",
+      "cues": [
+        "Eyes ahead",
+        "Arms wide and relaxed"
+      ],
+      "mistake": "Dropping one hip",
+      "readiness": "Start with a steady two-foot glide and a reliable stop.",
+      "illustration": "forward",
+      "media": null
+    },
+    "edges": {
+      "name": "Inside and outside edges",
+      "fi": "Sisäkaaret ja ulkokaaret",
+      "description": "Trace shallow curves. The inside edge faces the big toe and the outside edge faces the little toe.",
+      "target": "Try both edges on each foot",
+      "cues": [
+        "Look into the curve",
+        "Keep the skating knee soft"
+      ],
+      "mistake": "Forcing the ankle sideways",
+      "readiness": "Begin on two feet. Try one foot only after steady glides.",
+      "illustration": "curve",
+      "media": null
+    },
+    "turns": {
+      "name": "Two-foot turns",
+      "fi": "Kahden jalan käännökset",
+      "description": "Turn on both feet from forward to backward and back again.",
+      "target": "Practise both directions",
+      "cues": [
+        "Keep feet close",
+        "Bend, rise gently and bend again"
+      ],
+      "mistake": "Swinging arms for speed",
+      "readiness": "Use stationary turns first. Move only when comfortable skating both ways.",
+      "illustration": "turn",
+      "media": null
+    },
+    "hops": {
+      "name": "Small two-foot hops",
+      "fi": "Tasajalkahypyt",
+      "description": "Bend and rise on both feet. If ready, add a tiny hop and land on two feet.",
+      "target": "2 sets of 5",
+      "cues": [
+        "Stay upright",
+        "Land softly with bent knees"
+      ],
+      "mistake": "Stiff landings",
+      "readiness": "Keep blades on the ice unless already taught and comfortable with hops.",
+      "illustration": "hop",
+      "media": null
+    },
+    "landing": {
+      "name": "Jump landing position",
+      "fi": "Hypyn alastuloasento",
+      "description": "Hold a backward one-foot glide with the free leg reaching behind. No jump needed.",
+      "target": "Aim for 3 seconds",
+      "cues": [
+        "Soft skating knee",
+        "Keep chest lifted"
+      ],
+      "mistake": "Folding at the waist",
+      "readiness": "Start with backward glides. Add an outside edge only when taught and steady.",
+      "illustration": "back",
+      "media": null
+    },
+    "forward-crossovers": {
+      "name": "Forward crossovers",
+      "fi": "Sirklaus eteenpäin",
+      "description": "Follow a forward circle. Cross the outside foot in front and transfer weight before stepping out.",
+      "target": "Alternate directions",
+      "cues": [
+        "Look around the curve",
+        "Keep knees bent"
+      ],
+      "mistake": "Hurrying the step",
+      "readiness": "Use forward circle glides until comfortable on edges and taught the crossing.",
+      "illustration": "circle",
+      "media": null
+    },
+    "directions": {
+      "name": "Turns and changes of direction",
+      "fi": "Käännökset ja suunnanvaihdot",
+      "description": "Link forward and backward skating with controlled two-foot turns.",
+      "target": "Repeat both ways",
+      "cues": [
+        "Check behind you",
+        "Glide between turns"
+      ],
+      "mistake": "Turning without space",
+      "readiness": "Practise stationary turns if either glide feels unstable.",
+      "illustration": "turn",
+      "media": null
+    },
+    "prep": {
+      "name": "Jump preparation",
+      "fi": "Hyppyihin valmistautuminen",
+      "description": "Combine knee bends, gentle rises, familiar small hops and landing glides.",
+      "target": "Alternate short sets with easy glides",
+      "cues": [
+        "Keep your head up",
+        "Soften knees on landing"
+      ],
+      "mistake": "Trying new jumps alone",
+      "readiness": "Bunny hop and waltz jump (valssihyppy) are future goals. Only practise jumps after a qualified instructor teaches them and confirms readiness. Otherwise keep both blades down.",
+      "illustration": null,
+      "media": null
+    },
+    "creative": {
+      "name": "Creative skating",
+      "fi": "Luova luistelu",
+      "description": "Make a short sequence of familiar moves.",
+      "target": "Link 3 or 4 movements",
+      "cues": [
+        "Use easy glides between skills",
+        "Look where you are going"
+      ],
+      "mistake": "Rushing transitions",
+      "readiness": "Choose only movements you can stop safely from.",
+      "illustration": null,
+      "media": null
+    }
+  }
+}

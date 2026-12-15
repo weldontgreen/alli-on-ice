@@ -1,24 +1,29 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#102a43">
-    <meta name="description" content="Alli on Ice — a skating training companion.">
-    <title>Alli on Ice</title>
-    <link rel="icon" href="./icon.svg" type="image/svg+xml">
-    <link rel="manifest" href="./manifest.webmanifest">
-    <link rel="stylesheet" href="./styles.css">
-    <script src="./app.js" defer></script>
-  </head>
-  <body>
-    <main class="card">
-      <img class="app-icon" src="./icon.svg" alt="">
-      <p class="eyebrow">A skating training companion</p>
-      <h1>Alli on Ice</h1>
-      <p class="intro">A little space to celebrate the practice, progress, and joy behind every glide.</p>
-      <div class="ice-line" aria-hidden="true"></div>
-      <p class="status" id="app-status" role="status">Your next practice starts here.</p>
-    </main>
-  </body>
-</html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f1f8fe">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Alli on Ice">
+<title>Alli on Ice</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/180.png">
+<link rel="icon" href="./icon.svg">
+<link rel="stylesheet" href="./styles.css">
+<script type="module" src="./app.js"></script>
+<body>
+<main>
+<header><img src="icon.svg" width="34" alt=""><h1>Alli on Ice</h1>
+<button id="settings" aria-label="Settings"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M10 2h4l.7 2.4 2 .9 2.2-1.1 2.2 3.6-1.9 1.8v4.8l1.9 1.8-2.2 3.6-2.2-1.1-2 .9L14 22h-4l-.7-2.4-2-.9-2.2 1.1-2.2-3.6 1.9-1.8V9.6L2.9 7.8l2.2-3.6 2.2 1.1 2-.9Z"/><circle cx="12" cy="12" r="3.5"/></svg></button></header>
+<nav aria-label="Training sessions"></nav>
+<section id="hero"><h2></h2><p></p></section>
+<div id="progress" role="status"></div>
+<progress aria-label="Minutes completed" max="30" value="0"></progress>
+<div id="list">Loading training…</div>
+<footer><button id="prev">‹　Previous</button><button id="reset">↺ Start fresh</button><button id="next">Next　›</button></footer>
+<div id="notice" role="alert"></div>
+<button hidden id="update">Update available · Reload</button>
+<small id="status" role="status"></small>
+</main>
+<dialog aria-labelledby="heading"><header><h2 id="heading"></h2><button aria-label="Close" id="close">×</button></header><article></article></dialog>
+</body></html>
